@@ -13,6 +13,9 @@ node_modules/
 dist/
 .angular/
 
+# Nested repository metadata kept only on this machine
+.git.nested/
+
 # OS / IDE
 .idea/
 .vscode/
