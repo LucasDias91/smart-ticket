@@ -26,7 +26,7 @@ O pipeline SVM fica em `smart-ticket-api/app/ml/artifacts/smart_ticket_pipeline.
 Na pasta `smart-ticket-api`, com o ambiente virtual ativo:
 
 ```bash
-pytest -v
+python -m pytest -v
 ```
 
 O teste de desempenho recarrega o modelo, avalia o holdout e falha se acurácia, F1 weighted ou F1 macro ficarem abaixo do limite.

@@ -69,7 +69,7 @@ CORS está configurado para desenvolvimento (`allow_origins=["*"]`).
 Na pasta `smart-ticket-api`, com o ambiente virtual ativo:
 
 ```bash
-pytest -v
+python -m pytest -v
 ```
 
 Além dos testes da API, `tests/test_model_performance.py` recarrega o pipeline embarcado, avalia o holdout em `data/test_holdout.csv` e falha se acurácia, F1 weighted ou F1 macro ficarem abaixo dos limites. Trocar o `.joblib` por um modelo pior interrompe essa checagem.
